@@ -3,7 +3,7 @@ module whatsapp-client
 go 1.26.0
 
 require (
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/mdp/qrterminal v1.0.1
 	github.com/prometheus/client_golang v1.25.0
 	go.mau.fi/whatsmeow v0.0.0-20261102152715-54038813c47f
