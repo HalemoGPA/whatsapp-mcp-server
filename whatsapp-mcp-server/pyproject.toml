@@ -5,7 +5,7 @@ description = "Private, authenticated WhatsApp MCP server (HTTP transport)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "fastmcp>=4.1.4",
+    "fastmcp>=4.2.10",
     # `[standard]` pulls in uvloop + httptools + websockets - real perf wins
     # on Linux/x86 over the pure-Python defaults; uvicorn picks them up
     # automatically when present.
@@ -15,7 +15,7 @@ dependencies = [
     # is deliberately NOT declared - an undeclared import is a bug, and a
     # declared non-import is a lie about what this package needs.
     "requests>=2.34.2",
-    "prometheus-client>=0.26.0",
+    "prometheus-client>=0.27.0",
     # media.py: HKDF + AES-CBC to decrypt WhatsApp CDN blobs directly. Already
     # present transitively via fastmcp, but declared because we import it
     # directly - a transitive pull is not a contract.
@@ -25,7 +25,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.3",
+    "ruff>=0.17.8",
 ]
 
 # Tool config (pytest, ruff) lives in the repo-root pyproject.toml, because the
